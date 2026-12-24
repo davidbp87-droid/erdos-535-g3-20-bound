@@ -1,0 +1,11 @@
+SAT witness search (CaDiCaL via python-sat, encoding in sat535.py):
+N=192 K=19 result=SAT set: [12, 18, 20, 24, 40, 45, 48, 50, 54, 75, 77, 80, 91, 96, 135, 143, 160, 162, 192]
+N=240 K=20 result=SAT set: [14, 21, 30, 36, 54, 56, 60, 63, 72, 112, 120, 143, 144, 162, 187, 189, 196, 221, 224, 240]
+N=220 K=20 result=SAT set: [21, 25, 28, 40, 48, 60, 63, 66, 70, 72, 80, 96, 125, 160, 180, 189, 192, 196, 198, 216]
+N=210 K=20 timeout 150s (inconclusive); N=200 K=20 timeout 150s (inconclusive)
+N=215 K=20 timeout 900s wall under shared CPU (inconclusive)
+UNSAT attempts (inconclusive, stopped): N=191 K=19 CaDiCaL plain encoding
+  >24 CPU-min; N=188 K=19 MapleCM clique encoding >24 CPU-min;
+  earlier Glucose clique N=191 >14 CPU-min before a service restart.
+Annealing (anneal535.c): best cost 1 (one forbidden triple) for K=19 at
+  every N in 185..191, 3 seeds each, 3M iterations; cost 0 at N=192.

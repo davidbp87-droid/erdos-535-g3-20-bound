@@ -1,5 +1,9 @@
 # Erdős #535 (r=3) — g_3(20) ≤ 216 witness (finite partial result)
 
+## Correction / follow-up (2026-12-25)
+
+Correction / follow-up (2026-12-25, review): another reader claimed g_3(19) <= 192 on 24 December 2026. The 19-set in [1,192] below is therefore an independent witness for that bound, not a new one. The main claim of this package, g_3(20) <= 216, is unaffected.
+
 $f_r(N)$ is the largest size of $A\subseteq\{1,\dots,N\}$ with no $r$
 distinct elements whose pairwise gcds are all equal;
 $g_3(k)=\min\{N:f_3(N)\ge k\}$. The asymptotic estimate of $f_r(N)$
